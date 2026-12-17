@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi, I'm Pardis Garavand 👋
 
-<!--
-**PardisG/PardisG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M.Sc. Candidate in **Astronomy & Astrophysics** at Kharazmi University, focusing on **galaxy evolution, environmental quenching, and Astro-ML**.
 
-Here are some ideas to get you started:
+#### 🔭 Research Interests
+- Galaxy evolution & environmental quenching in cosmological simulations (**IllustrisTNG**)
+- Graph Neural Networks (**GNNs**), representation learning & leak-free spatial validation
+- Astronomical image morphology & machine learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 📄 Selected Publication & Software
+- **Paper:** H. Safari, N. Alipour, H. Ghaderi, & **P. Garavand**, *"Zernike moments description of solar and astronomical features: Python code"*, IJAA (2023) — [arXiv:2308.13562](https://arxiv.org/abs/2308.13562)
+- **PyPI Package:** [`ZEMO`](https://pypi.org/project/ZEMO/) — Python package for Zernike moment feature extraction of square astronomical images.
+
+#### 🛠️ Core Stack
+`Python` · `NumPy` · `Pandas` · `SciPy` · `scikit-learn` · `PyTorch` · `Parquet` · `Linux`
+
+#### 📫 Contact
+- Email: `pardisegaravand@gmail.com`
